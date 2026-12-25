@@ -21,7 +21,7 @@
       </a>
       <nav aria-label="Primary">
         <ul class="nav-list">
-          <li><a href="#how-it-works">How it works</a></li>
+          <li><a href="#how-it-works">How</a></li>
           <li><a href="#pricing">Pricing</a></li>
           <li><a href="#faq">FAQ</a></li>
         </ul>
@@ -31,88 +31,152 @@
 
   <main id="main-content" tabindex="-1">
     <section class="hero" aria-labelledby="hero-title">
-      <div class="container hero-inner">
-        <h1 id="hero-title">Backspace for DMs</h1>
-        <p class="hero-lead">Unsend your side of the chat. Their messages stay.</p>
-        <div class="hero-actions">
-          <a href="https://chromewebstore.google.com/detail/backspace-for-dms/dphhnajmhkdejhfmbknkdopfhjhcdmhd" class="btn btn-primary">Add to Chrome</a>
-          <a href="https://rzp.io/rzp/vs3sBcmy" class="btn btn-secondary">Get unlimited</a>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            <span>Desktop Chrome Extension</span>
+          </p>
+
+          <h1 id="hero-title">Unsend your side of the chat.</h1>
+          <p class="hero-lead">Clear your old Instagram DMs in bulk from desktop Chrome. The other person's messages stay untouched.</p>
+
+          <div class="mobile-callout" role="note">
+            <span class="mobile-callout-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </span>
+            <div class="mobile-callout-body">
+              <strong>Viewing on your phone? How to install</strong>
+              <ol class="mobile-steps">
+                <li>Open <code>backspacedm.github.io</code> in Chrome on your laptop or computer</li>
+                <li>Click <strong>Add to Chrome</strong> and confirm on the Chrome Web Store</li>
+                <li>Open <code>instagram.com/direct</code>, open a chat, and click the extension icon</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a href="https://chromewebstore.google.com/detail/backspace-for-dms/dphhnajmhkdejhfmbknkdopfhjhcdmhd" class="btn btn-primary">
+              <span>Add to Chrome</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+            </a>
+            <a href="#how-it-works" class="btn btn-ghost">See how it works</a>
+          </div>
+
+          <ul class="trust-row" aria-label="Privacy and safety highlights">
+            <li>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <span>Runs locally</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              <span>No message storage</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
+              <span>Scan before deleting</span>
+            </li>
+          </ul>
         </div>
-        <p class="hero-meta">Desktop Chrome extension · First 50 unsends free 🤙</p>
+
+        <div class="hero-visual">
+          <div class="device-frame">
+            <img src="screens/4-scanned.png" width="760" height="1360" alt="Backspace for DMs side panel showing 1,839 messages ready to unsend with Total, Yours, and Calls counts">
+          </div>
+        </div>
       </div>
     </section>
 
     <section id="how-it-works" class="section" aria-labelledby="how-title">
       <div class="container">
-        <h2 id="how-title">How it works</h2>
-        <p class="section-lead">Three steps in your open Instagram tab. Nothing gets touched until you hit start.</p>
+        <div class="section-head">
+          <h2 id="how-title">How it works</h2>
+          <p class="section-lead">Three calm steps inside your open Instagram tab. Nothing is deleted until you confirm.</p>
+        </div>
 
         <ol class="steps-grid">
           <li class="card step-card">
             <span class="step-num" aria-hidden="true">1</span>
             <h3>Open a chat</h3>
-            <p>Go to <code>instagram.com/direct</code> in desktop Chrome, open a conversation, and open the extension side panel.</p>
+            <p>Visit <code>instagram.com/direct</code> in desktop Chrome, open a DM, and launch the side panel.</p>
           </li>
           <li class="card step-card">
             <span class="step-num" aria-hidden="true">2</span>
-            <h3>Scan</h3>
-            <p>Click Scan chat. We count your messages first — nothing gets deleted yet ☝️</p>
+            <h3>Scan first</h3>
+            <p>See your exact Total, Yours, and Calls counts plus an estimated time — nothing gets touched yet.</p>
           </li>
           <li class="card step-card">
             <span class="step-num" aria-hidden="true">3</span>
-            <h3>Unsend</h3>
-            <p>Pick a date filter, order, and speed. Confirm once, and let it work through your messages.</p>
+            <h3>Unsend safely</h3>
+            <p>Pick a date range, order, and speed. Pause, tweak settings, or switch chats anytime.</p>
           </li>
         </ol>
 
-        <div class="screens-grid" aria-label="Extension screenshots">
-          <figure class="screen-figure">
-            <img src="screens/1-open-chat.png" alt="Side panel asking you to open an Instagram DM chat with a quick 3-step guide" loading="lazy">
-            <figcaption>1. Open Instagram DMs</figcaption>
-          </figure>
-          <figure class="screen-figure">
-            <img src="screens/2-ready.png" alt="Side panel connected to a chat and ready to scan" loading="lazy">
-            <figcaption>2. Ready to scan</figcaption>
-          </figure>
-          <figure class="screen-figure">
-            <img src="screens/3-scanning.png" alt="Side panel scanning a chat with live progress bar and pause button" loading="lazy">
-            <figcaption>3. Live scanning progress</figcaption>
-          </figure>
-          <figure class="screen-figure">
-            <img src="screens/4-scanned.png" alt="Side panel showing Total, Yours, and Calls counts after scanning" loading="lazy">
-            <figcaption>4. Review counts before unsending</figcaption>
-          </figure>
-          <figure class="screen-figure">
-            <img src="screens/5-settings.png" alt="Settings panel with date filter, order, speed presets, reactions, and privacy screen" loading="lazy">
-            <figcaption>5. Filters, order &amp; speed settings</figcaption>
-          </figure>
-          <figure class="screen-figure">
-            <img src="screens/6-activate.png" alt="Activation sheet showing launch price and licence key input" loading="lazy">
-            <figcaption>6. One-time unlock &amp; activate</figcaption>
-          </figure>
+        <div class="gallery-wrap">
+          <p class="gallery-hint" aria-hidden="true">Swipe to preview screens →</p>
+          <div class="screens-grid" aria-label="Extension screenshots">
+            <figure class="screen-figure">
+              <img src="screens/1-open-chat.png" width="760" height="1360" alt="Side panel asking you to open an Instagram DM chat with a quick 3-step guide" loading="lazy">
+              <figcaption>1. Open Instagram DMs</figcaption>
+            </figure>
+            <figure class="screen-figure">
+              <img src="screens/2-ready.png" width="760" height="1360" alt="Side panel connected to a chat and ready to scan" loading="lazy">
+              <figcaption>2. Ready to scan</figcaption>
+            </figure>
+            <figure class="screen-figure">
+              <img src="screens/3-scanning.png" width="760" height="1360" alt="Side panel scanning a chat with live progress bar and pause button" loading="lazy">
+              <figcaption>3. Live scanning progress</figcaption>
+            </figure>
+            <figure class="screen-figure">
+              <img src="screens/4-scanned.png" width="760" height="1360" alt="Side panel showing Total, Yours, and Calls counts after scanning" loading="lazy">
+              <figcaption>4. Review counts first</figcaption>
+            </figure>
+            <figure class="screen-figure">
+              <img src="screens/5-settings.png" width="760" height="1360" alt="Settings panel with date filter, order, speed presets, reactions, and privacy screen" loading="lazy">
+              <figcaption>5. Filters, order &amp; speed</figcaption>
+            </figure>
+            <figure class="screen-figure">
+              <img src="screens/6-activate.png" width="760" height="1360" alt="Activation sheet showing launch price and licence key input" loading="lazy">
+              <figcaption>6. One-time unlock</figcaption>
+            </figure>
+          </div>
         </div>
       </div>
     </section>
 
     <section id="scope" class="section section-alt" aria-labelledby="scope-title">
       <div class="container">
-        <h2 id="scope-title">What it does &amp; what it doesn't</h2>
+        <div class="section-head">
+          <h2 id="scope-title">What it does &amp; what it doesn't</h2>
+          <p class="section-lead">Clear expectations before you install.</p>
+        </div>
+
         <div class="two-col">
           <div class="card scope-card">
-            <h3 class="scope-heading is-yes">What it does</h3>
+            <h3 class="scope-heading">
+              <span class="scope-badge is-yes" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              What it does
+            </h3>
             <ul class="scope-list">
-              <li>Unsends YOUR messages (with optional filters: everything, or older than 1 month, 6 months, or 1 year)</li>
-              <li>Can remove YOUR reactions on their messages (best effort)</li>
-              <li>Works on big chats — saves your scan locally for 30 days so you can stop and resume later</li>
-              <li>Runs on your own computer, inside your browser</li>
+              <li>Unsends <strong>your</strong> messages — filter by Everything, or older than 1 month, 6 months, or 1 year</li>
+              <li>Can remove your reactions on their messages (best effort)</li>
+              <li>Saves scan counts locally so you can pause, switch chats, and resume later</li>
+              <li>Runs inside your browser — never sends message text, media, or passwords anywhere</li>
             </ul>
           </div>
           <div class="card scope-card">
-            <h3 class="scope-heading is-no">What it doesn't</h3>
+            <h3 class="scope-heading">
+              <span class="scope-badge is-no" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+              </span>
+              What it doesn't
+            </h3>
             <ul class="scope-list">
-              <li>Delete their messages — their side of the chat stays as it is</li>
-              <li>Undo anything — once a message is unsent, it is gone for good 💀</li>
-              <li>Work in languages other than English — Instagram's interface needs to be in English</li>
+              <li>Delete their messages — their side of the conversation stays intact</li>
+              <li>Undo deletions — once a message is unsent on Instagram, it is gone permanently</li>
+              <li>Work in languages other than English — Instagram's web interface must be in English</li>
             </ul>
           </div>
         </div>
@@ -121,20 +185,33 @@
 
     <section id="speed-safety" class="section" aria-labelledby="safety-title">
       <div class="container narrow">
-        <h2 id="safety-title">Speed &amp; safety</h2>
+        <div class="section-head">
+          <h2 id="safety-title">Speed &amp; safety</h2>
+          <p class="section-lead">Built with randomized pauses and built-in rests.</p>
+        </div>
+
         <div class="card safety-card">
-          <p>
-            <strong>Balanced</strong> is the default (about 2–4 seconds per message, with a short rest every 40).
-            <strong>Fast</strong> (2–3 seconds, rest every 60) and <strong>Custom</strong> also exist, along with a
-            <strong>Privacy screen</strong> option that covers the chat tab while it runs.
+          <div class="speed-grid">
+            <div class="speed-tile">
+              <div class="speed-title">Balanced <span class="mini-pill">Default</span></div>
+              <p>2–4 sec per message, short rest every 40.</p>
+            </div>
+            <div class="speed-tile">
+              <div class="speed-title">Fast</div>
+              <p>2–3 sec per message, short rest every 60.</p>
+            </div>
+            <div class="speed-tile">
+              <div class="speed-title">Custom</div>
+              <p>Set your own delay and break schedule.</p>
+            </div>
+          </div>
+
+          <p class="safety-body">
+            Going very fast or running multiple chat tabs at once raises the chance of a temporary Instagram action limit. If a block or rate-limit warning appears, the extension stops right away. You can also turn on the built-in <strong>Privacy screen</strong> to hide the chat while it runs.
           </p>
-          <p>
-            Going very fast — or running multiple chat tabs at the same time — raises the chance Instagram
-            temporarily blocks your account. If Instagram shows a block or rate-limit warning, we stop right away
-            to protect your account.
-          </p>
+
           <p class="honesty-note">
-            Heads up: automating actions may go against Instagram's rules. Use it at your own risk. Slower is safer 🙏
+            Honest note: automating actions may go against Instagram's rules. Use at your own risk — slower speeds are safer.
           </p>
         </div>
       </div>
@@ -142,17 +219,31 @@
 
     <section id="pricing" class="section section-alt" aria-labelledby="pricing-title">
       <div class="container narrow">
-        <h2 id="pricing-title">Pricing</h2>
+        <div class="section-head centered">
+          <h2 id="pricing-title">Simple one-time pricing</h2>
+          <p class="section-lead">No subscription. No recurring charges.</p>
+        </div>
+
         <div class="card pricing-card">
-          <p class="pricing-headline">First 50 unsends free. Then <del>₹499</del> ₹299 · Launch price once, unlimited, no subscription.</p>
+          <div class="price-display">
+            <span class="price-main">₹299</span>
+            <del class="price-old">₹499</del>
+            <span class="price-pill">Launch price</span>
+          </div>
+
           <ul class="pricing-points">
-            <li>Try it on your own chat before paying anything</li>
-            <li>One-time payment — no recurring fees</li>
-            <li>Each licence key works on 1 device</li>
+            <li>Install on desktop Chrome and try it on your own chat first</li>
+            <li>Unlimited unsends once unlocked — one-time payment</li>
+            <li>Upgrade anytime right inside the extension</li>
+            <li>Licence key works on 1 device</li>
           </ul>
+
           <div class="pricing-actions">
-            <a href="https://rzp.io/rzp/vs3sBcmy" class="btn btn-primary">Get unlimited</a>
-            <a href="https://chromewebstore.google.com/detail/backspace-for-dms/dphhnajmhkdejhfmbknkdopfhjhcdmhd" class="btn btn-secondary">Add to Chrome</a>
+            <a href="https://chromewebstore.google.com/detail/backspace-for-dms/dphhnajmhkdejhfmbknkdopfhjhcdmhd" class="btn btn-primary btn-full">
+              <span>Add to Chrome</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+            </a>
+            <p class="pricing-sub">On your phone? Open <code>backspacedm.github.io</code> on desktop Chrome to install.</p>
           </div>
         </div>
       </div>
@@ -160,7 +251,10 @@
 
     <section id="faq" class="section" aria-labelledby="faq-title">
       <div class="container narrow">
-        <h2 id="faq-title">FAQ</h2>
+        <div class="section-head">
+          <h2 id="faq-title">FAQ</h2>
+        </div>
+
         <div class="faq-list">
           <details class="faq-item">
             <summary>Does it delete their messages?</summary>
@@ -193,12 +287,12 @@
           <details class="faq-item">
             <summary>Does it work on phone?</summary>
             <div class="faq-body">
-              <p>No, desktop Chrome only. It is a Chrome extension that runs in Chrome's side panel on <code>instagram.com</code>.</p>
+              <p>No, desktop Chrome only. Open <code>backspacedm.github.io</code> on your laptop or computer in Chrome to install it in Chrome's side panel.</p>
             </div>
           </details>
 
           <details class="faq-item">
-            <summary>Which languages?</summary>
+            <summary>Which languages are supported?</summary>
             <div class="faq-body">
               <p>English only. Your Instagram web interface needs to be in English so the extension can find labels like "Unsend" and "Message actions".</p>
             </div>
@@ -207,14 +301,14 @@
           <details class="faq-item">
             <summary>How do I get my licence key?</summary>
             <div class="faq-body">
-              <p>After your one-time payment, your licence key is generated and emailed to you. Paste it into the extension's side panel and click Activate. One key works on 1 device.</p>
+              <p>After your one-time payment inside the extension, your licence key is generated and emailed to you automatically. Paste it into the side panel and click Activate. One key works on 1 device.</p>
             </div>
           </details>
 
           <details class="faq-item">
             <summary>Why does Chrome say "not trusted by Enhanced Safe Browsing"?</summary>
             <div class="faq-body">
-              <p>Chrome shows this standard prompt for almost every newly published extension from a new developer account until it builds install history. Click "Continue to install" if you'd like to try it, and remember you can review our <a href="privacy.html">privacy policy</a> anytime.</p>
+              <p>Chrome shows this standard prompt for almost every newly published extension from a new developer account until it builds install history. Click "Continue to install" if you'd like to try it, and review our <a href="privacy.html">privacy policy</a> anytime.</p>
             </div>
           </details>
 
@@ -231,16 +325,22 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
+      <div class="footer-brand-row">
+        <a href="./" class="brand">
+          <img src="favicon.png" alt="" width="20" height="20" class="brand-icon">
+          <span>Backspace for DMs</span>
+        </a>
+        <a href="mailto:backspacefordms@gmail.com" class="footer-email">backspacefordms@gmail.com</a>
+      </div>
       <nav aria-label="Legal">
         <ul class="footer-links">
           <li><a href="privacy.html">Privacy</a></li>
           <li><a href="refund.html">Refund policy</a></li>
           <li><a href="terms.html">Terms</a></li>
           <li><a href="contact.html">Contact</a></li>
-          <li><a href="mailto:backspacefordms@gmail.com">backspacefordms@gmail.com</a></li>
         </ul>
       </nav>
-      <p class="disclaimer">Backspace for DMs is not affiliated with, endorsed by, or sponsored by Instagram or Meta.</p>
+      <p class="disclaimer">Backspace for DMs is an independent tool and is not affiliated with, endorsed by, or sponsored by Instagram or Meta.</p>
     </div>
   </footer>
 </body>
