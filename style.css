@@ -389,9 +389,14 @@
   }
 
   .mobile-callout-desc {
+    color: var(--muted);
+    font-size: 0.91rem;
+    line-height: 1.48;
+  }
+
+  .mobile-callout-desc strong {
     color: var(--text);
-    font-size: 0.9rem;
-    line-height: 1.45;
+    font-weight: 700;
   }
 
   .copy-box {
@@ -466,13 +471,18 @@
     font-weight: 720;
   }
 
-  .hero-actions .hero-install-desktop {
+  .hero-actions .hero-install-desktop,
+  .hero-actions .hero-see-how {
     display: none;
   }
 
+  .hero-actions {
+    margin-block-start: 0;
+  }
+
   .mobile-store-link {
-    margin-block-start: 0.6rem;
-    font-size: 0.86rem;
+    margin-block-start: 0.9rem;
+    font-size: 0.88rem;
     text-align: center;
     width: 100%;
   }
@@ -1107,7 +1117,8 @@
       display: none;
     }
 
-    .hero-actions .hero-install-desktop {
+    .hero-actions .hero-install-desktop,
+    .hero-actions .hero-see-how {
       display: inline-flex;
     }
 
