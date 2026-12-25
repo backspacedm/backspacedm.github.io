@@ -346,31 +346,33 @@
     max-inline-size: 32rem;
   }
 
-  /* Mobile-only calm guidance card */
+  /* Mobile-only highlighted guidance card */
   .mobile-callout {
     margin-block-start: 1.25rem;
     width: 100%;
     display: flex;
     align-items: flex-start;
     gap: 0.75rem;
-    padding: 0.875rem 1rem;
+    padding: 1rem 1.05rem;
     border-radius: var(--radius);
-    background: var(--surface);
-    border: 1px solid var(--border);
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
-    font-size: 0.9rem;
-    line-height: 1.45;
+    background: var(--accent-soft);
+    background: color-mix(in srgb, var(--accent) 13%, var(--surface));
+    border: 1px solid var(--accent);
+    border-color: color-mix(in srgb, var(--accent) 52%, var(--border));
+    box-shadow: 0 8px 28px -10px color-mix(in srgb, var(--accent) 40%, transparent);
+    font-size: 0.92rem;
+    line-height: 1.48;
   }
 
   .mobile-callout-icon {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    inline-size: 32px;
-    block-size: 32px;
-    border-radius: 8px;
-    background: var(--accent-soft);
-    color: var(--accent);
+    inline-size: 34px;
+    block-size: 34px;
+    border-radius: 9px;
+    background: var(--accent);
+    color: var(--accent-text);
     flex-shrink: 0;
     margin-block-start: 1px;
   }
@@ -381,32 +383,42 @@
 
   .mobile-callout strong {
     display: block;
-    font-weight: 720;
-    margin-block-end: 0.35rem;
+    font-weight: 760;
+    font-size: 0.96rem;
+    color: var(--text);
+    margin-block-end: 0.45rem;
   }
 
   .mobile-steps {
     margin: 0;
-    padding-inline-start: 1.15rem;
+    padding-inline-start: 1.2rem;
     display: flex;
     flex-direction: column;
-    gap: 0.3rem;
-    color: var(--muted);
-    font-size: 0.88rem;
-    line-height: 1.45;
+    gap: 0.4rem;
+    color: var(--text);
+    font-size: 0.9rem;
+    line-height: 1.48;
   }
 
   .mobile-steps strong {
     display: inline;
     color: var(--text);
-    font-weight: 700;
+    font-weight: 740;
+    font-size: inherit;
     margin: 0;
   }
 
-  .mobile-callout code {
-    color: var(--text);
-    font-weight: 600;
-    font-size: 0.84em;
+  .inline-link {
+    color: var(--accent);
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-thickness: 1.5px;
+    text-underline-offset: 0.18em;
+    overflow-wrap: anywhere;
+  }
+
+  .inline-link:hover {
+    color: var(--accent-hover);
   }
 
   .hero-actions {
@@ -579,9 +591,9 @@
     line-height: 1.5;
   }
 
-  /* Swipeable screenshot gallery on mobile -> 3x2 grid on desktop */
+  /* Swipeable screenshot gallery on mobile -> spacious 3+2 grid on desktop */
   .gallery-wrap {
-    margin-block-start: 2rem;
+    margin-block-start: 0.5rem;
   }
 
   .gallery-hint {
@@ -981,7 +993,8 @@
   /* Desktop breakpoint */
   @media (min-width: 48rem) {
     .container {
-      padding-inline: 1.5rem;
+      max-inline-size: 68rem;
+      padding-inline: 2rem;
     }
 
     .brand {
@@ -1016,12 +1029,24 @@
     }
 
     .section {
-      padding-block: 4.25rem;
+      padding-block: 4.75rem;
+    }
+
+    .section-steps {
+      border-block-start: 1px solid var(--border);
+    }
+
+    .section-head {
+      margin-block-end: 2.25rem;
     }
 
     .steps-grid {
       grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 1rem;
+      gap: 1.25rem;
+    }
+
+    .step-card {
+      padding: 1.6rem;
     }
 
     .gallery-hint {
@@ -1029,13 +1054,32 @@
     }
 
     .screens-grid {
-      grid-auto-flow: row;
-      grid-auto-columns: unset;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
       overflow-x: visible;
       margin-inline: 0;
       padding-inline: 0;
-      gap: 1.125rem;
+      padding-block-end: 0;
+      gap: 1.5rem;
+    }
+
+    .screen-figure {
+      flex: 0 1 280px;
+      padding: 0.875rem;
+      gap: 0.75rem;
+    }
+
+    .screen-figure img {
+      width: 100%;
+      height: 410px;
+      max-block-size: 410px;
+      object-fit: contain;
+      object-position: top center;
+    }
+
+    .screen-figure figcaption {
+      font-size: 0.9rem;
     }
 
     .two-col {
