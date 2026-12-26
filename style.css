@@ -421,6 +421,7 @@
   }
 
   .copy-btn {
+    touch-action: manipulation;
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -509,6 +510,7 @@
   }
 
   .btn {
+    touch-action: manipulation;
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -954,6 +956,7 @@
   }
 
   .faq-item summary {
+    touch-action: manipulation;
     list-style: none;
     cursor: pointer;
     padding: 1rem 1.125rem;
@@ -1181,6 +1184,7 @@
     }
 
     .ps-tab {
+      touch-action: manipulation;
       display: flex;
       align-items: flex-start;
       gap: 0.875rem;
@@ -1327,6 +1331,19 @@
 
     .pricing-card {
       padding: 2rem;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      transition-duration: 0.001ms !important;
+      animation-duration: 0.001ms !important;
     }
   }
 }

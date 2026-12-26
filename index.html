@@ -94,7 +94,7 @@
 
         <div class="hero-visual">
           <div class="device-frame">
-            <img src="screens/4-scanned.png" width="760" height="1360" alt="Backspace for DMs side panel showing 1,839 messages ready to unsend with Total, Yours, and Calls counts">
+            <img src="screens/4-scanned.png" width="760" height="1360" fetchpriority="high" alt="Backspace for DMs side panel showing 1,839 messages ready to unsend with Total, Yours, and Calls counts">
           </div>
         </div>
       </div>
@@ -184,23 +184,23 @@
             <p class="gallery-hint" aria-hidden="true">Swipe to preview screens →</p>
             <div class="screens-grid" aria-label="Extension screenshots">
               <figure class="screen-figure" data-step="1">
-                <img src="screens/1-open-chat.png" width="760" height="1360" alt="Side panel asking you to open an Instagram DM chat with a quick 3-step guide">
+                <img src="screens/1-open-chat.png" width="760" height="1360" loading="lazy" alt="Side panel asking you to open an Instagram DM chat with a quick 3-step guide">
                 <figcaption>1. Open Instagram DMs</figcaption>
               </figure>
               <figure class="screen-figure" data-step="2">
-                <img src="screens/2-ready.png" width="760" height="1360" alt="Side panel connected to a chat and ready to scan">
+                <img src="screens/2-ready.png" width="760" height="1360" loading="lazy" alt="Side panel connected to a chat and ready to scan">
                 <figcaption>2. Ready to scan</figcaption>
               </figure>
               <figure class="screen-figure" data-step="3">
-                <img src="screens/3-scanning.png" width="760" height="1360" alt="Side panel scanning a chat with live progress bar and pause button">
+                <img src="screens/3-scanning.png" width="760" height="1360" loading="lazy" alt="Side panel scanning a chat with live progress bar and pause button">
                 <figcaption>3. Live scanning progress</figcaption>
               </figure>
               <figure class="screen-figure" data-step="4">
-                <img src="screens/4-scanned.png" width="760" height="1360" alt="Side panel showing Total, Yours, and Calls counts after scanning">
+                <img src="screens/4-scanned.png" width="760" height="1360" loading="lazy" alt="Side panel showing Total, Yours, and Calls counts after scanning">
                 <figcaption>4. Review counts first</figcaption>
               </figure>
               <figure class="screen-figure" data-step="5">
-                <img src="screens/5-settings.png" width="760" height="1360" alt="Settings panel with date filter, order, speed presets, reactions, and privacy screen">
+                <img src="screens/5-settings.png" width="760" height="1360" loading="lazy" alt="Settings panel with date filter, order, speed presets, reactions, and privacy screen">
                 <figcaption>5. Filters, order &amp; speed</figcaption>
               </figure>
             </div>
@@ -258,11 +258,11 @@
         <div class="card safety-card">
           <div class="speed-grid">
             <div class="speed-tile">
-              <div class="speed-title">Balanced <span class="mini-pill">Default</span></div>
+              <div class="speed-title">Balanced</div>
               <p>2–4 sec per message, short rest every 40.</p>
             </div>
             <div class="speed-tile">
-              <div class="speed-title">Fast</div>
+              <div class="speed-title">Fast <span class="mini-pill">Default</span></div>
               <p>2–3 sec per message, short rest every 60.</p>
             </div>
             <div class="speed-tile">
@@ -306,14 +306,14 @@
           <details class="faq-item">
             <summary>Is it safe for my account?</summary>
             <div class="faq-body">
-              <p>Automating actions on Instagram may go against Instagram's rules, so there is always some risk. Slower speeds are safer. Balanced is the default with randomized pauses and periodic breaks, and if Instagram shows an action block or rate-limit warning, the extension stops right away. Use at your own risk.</p>
+              <p>Automating actions on Instagram may go against Instagram's rules, so there is always some risk. Slower speeds are safer. Fast is pre-selected for speed, while Balanced is slower with more frequent breaks. If Instagram shows an action block or rate-limit warning, the extension stops right away. Use at your own risk.</p>
             </div>
           </details>
 
           <details class="faq-item">
             <summary>Does it see my messages or passwords?</summary>
             <div class="faq-body">
-              <p>All scanning and unsending runs locally in your browser on your open Instagram tab. Your message text, media, chat names, usernames, and passwords are never sent to any external server. The extension only sends an anonymous install ID, a usage count, and a licence key (if activated) to our server. Locally in your browser, it uses your existing logged-in Instagram session cookies to perform the unsends.</p>
+              <p>All scanning and unsending runs locally in your browser on your open Instagram tab. Your message text, media, chat names, usernames, and passwords are never sent to any external server. Message text is held temporarily in local tab memory during scanning so you can download an optional whole-chat backup (.html) anytime (text only — no voice notes or reels), and it clears when you switch chats or close the tab. The extension only sends an anonymous install ID, a one-way SHA-256 hash of your logged-in Instagram numeric account ID (never the raw ID or username), a usage count, and a licence key (if activated) to our server. Locally in your browser, it uses your existing logged-in Instagram session cookies to perform the unsends.</p>
             </div>
           </details>
 
